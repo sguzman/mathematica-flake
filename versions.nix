@@ -17,6 +17,7 @@ let
       # nix --extra-experimental-features nix-command hash file Wolfram_14.3.0_LIN.sh
       # or let the build fail and print the wanted sha256, then paste it here.
       sha256 = lib.fakeSha256;
+      sha256 = "sha256-FvcXXijGOcuRA1UFyVvPIyR1YaK/qrkMpLxf+mz+A/c=";
       # Adjust the filename if your installer differs (e.g. _Bndl or _LIN_Bndl).
       installer = "Wolfram_14.3.0_LIN_Bndl.sh";
     }
